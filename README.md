@@ -109,7 +109,7 @@ For my other projects I use these two:
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub contributions, merged pull requests, longest streak and public repositories"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg"><img src="assets/years-light.svg" alt="Contributions per year, 2014 to 2026"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Repositories worked on in 2026, by main language"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg"><img src="assets/years-light.svg" alt="Contributions per year"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages of my repositories in the last 12 months"></picture>
 
 ## Contact
 
